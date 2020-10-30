@@ -2,10 +2,9 @@
 ## [link að boxinu og download](https://www.tinkercad.com/things/gr1sa5zf4QA-fantabulous-sango )
 ## 
 ## **Helstu atriði og vandamál**
-* **botn boxið** er **98mm X 60mm X 21mm** 
-* **top boxið** er **60,24mm x 98,07mm x 15mm**
-* það er FO skrifað á toppin og líka hola sem er fyrir kælingu
-* litlir pinnar á botni til að halda arduinoinu föstu
+* Þetta hulstur er hannað til að halda arduino chip og inniheldur 3 pinna til að halda því stöðugu
+* **Neðri kassin** er 98mm í breidd og 60mm í hæð og er 5mm þykk en er 2,5mm at topp til að toppurinn og botnin geta fest saman
+* **toppurinn** er 98mm í breidd og 60mm í hæð 5mm þykk og 2,5mm þykk að botni
 
 ## **Helstu vandamál**
 * að finna réttu hlutföllin fyrir allt
