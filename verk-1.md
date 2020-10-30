@@ -8,5 +8,7 @@
 ## **Helstu vandamál**
 * að finna réttu hlutföllin fyrir allt
 * að látta allt líta sæmilega vel út
-
+## **Verkferlið** notaði tinkercad til að hanna boxið og mæla það miðað við arduino 
 ## **mynd af mælingum** 
+![](https://github.com/fannarfent/VESM1_H20/blob/verk-1/VESM%20arduino%20.PNG?raw=true)
+![](https://github.com/fannarfent/VESM1_H20/blob/master/arduino%20top%20box.PNG?raw=true)
